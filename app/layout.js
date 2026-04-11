@@ -21,16 +21,22 @@ export const metadata = {
     "Luxurious cabin hotel, located in the heart of the Italian Dolomites, surrounded by beautiful mountains and dark forests.",
 };
 
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+};
+
 export default function RootLayout({ children }) {
   return (
     <html>
       <body
-        className={`${josefin.className} bg-primary-950 text-primary-100 min-h-screen flex flex-col antialiased relative`}
+        className={`${josefin.className} bg-primary-950 text-primary-100 min-h-screen flex flex-col antialiased relative overflow-x-hidden`}
       >
         <Header />
 
         <div className="flex-1 px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-12 grid">
-          <main className="max-w-7xl mx-auto w-full">
+          <main className="max-w-7xl mx-auto w-full overflow-x-hidden">
             <ReservationProvider>{children}</ReservationProvider>
           </main>
         </div>

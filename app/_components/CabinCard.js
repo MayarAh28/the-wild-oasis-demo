@@ -6,13 +6,13 @@ function CabinCard({ cabin }) {
   const { id, name, maxCapacity, regularPrice, discount, image } = cabin;
 
   return (
-    <div className="flex flex-col sm:flex-row border-primary-800 border">
-      <div className="flex-1 relative min-h-[10rem] sm:min-h-[12rem] lg:min-h-[16rem]">
+    <div className="flex flex-col border-primary-800 border w-full">
+      <div className="relative h-48 sm:h-56 lg:h-64 w-full">
         <Image
           fill
           src={image}
           alt={`Cabin ${name}`}
-          className="object-cover sm:border-r sm:border-primary-800"
+          className="object-cover"
         />
       </div>
       <div className="flex-grow">
